@@ -4,58 +4,54 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AlphaViewer</title>
-  <style>
-    :root { --bg:#060914; --surface:#111827; --border:#1f2a3d; --text:#e8edf5; --muted:#9aa6b8; --accent:#188bff; }
-    * { box-sizing: border-box; }
-    body { margin:0; background:var(--bg); color:var(--text); font:17px/1.65 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-    header { border-bottom:1px solid var(--border); }
-    .wrap { max-width:820px; margin:0 auto; padding:0 20px; }
-    nav { display:flex; align-items:center; gap:22px; padding:18px 0; flex-wrap:wrap; }
-    nav .brand { font-weight:700; font-size:20px; color:var(--text); text-decoration:none; margin-right:auto; }
-    nav .brand span { color:var(--accent); }
-    nav a { color:var(--muted); text-decoration:none; }
-    nav a:hover, nav a.on { color:var(--text); }
-    main { padding:40px 0 60px; }
-    h1 { font-size:34px; line-height:1.2; margin:0 0 8px; }
-    h2 { font-size:22px; margin:36px 0 8px; }
-    p, li { color:var(--text); }
-    .muted { color:var(--muted); }
-    a { color:var(--accent); }
-    ul { padding-left:22px; }
-    .card { background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:18px 22px; margin:18px 0; }
-    footer { border-top:1px solid var(--border); color:var(--muted); font-size:14px; padding:22px 0 40px; }
-  </style>
+  <meta name="description" content="A free, self-hosted media server. Watch your own movies and TV shows on Roku, Xbox or in a web browser.">
+  <meta property="og:title" content="AlphaViewer">
+  <meta property="og:description" content="A free, self-hosted media server. Watch your own movies and TV shows on Roku, Xbox or in a web browser.">
+  <meta property="og:image" content="https://paradox34690.github.io/hero.jpg">
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header><div class="wrap"><nav>
-  <a class="brand" href="index.html">Alpha<span>Viewer</span></a>
-  <a href="index.html" class="on">Home</a>
+  <a class="brand" href="index.html"><img src="icon.png" alt=""><span>Alpha<span>Viewer</span></span></a>
+  <a href="index.html" class="on" aria-current="page">Home</a>
   <a href="support.html">Support</a>
   <a href="privacy.html">Privacy</a>
+  <a href="terms.html">Terms</a>
 </nav></div></header>
+<img class="hero" src="hero.jpg" width="1640" height="700" alt="AlphaViewer">
 <main><div class="wrap">
-  <h1>AlphaViewer</h1>
-  <p class="muted">Your own media server, on your own hardware, on your TV.</p>
-
-  <p>AlphaViewer is a free, self-hosted media server. You run it on your own computer at home, point it at your own movies and TV shows, and watch them from a web browser, a Roku, or an Xbox. There are no accounts with us, no subscriptions and no ads.</p>
+<h1>Your movies. Your shows. Your server.</h1>
+  <p>AlphaViewer is a free media server that you run on your own computer. Point it at the movies and TV shows you already have, then watch them on a Roku, an Xbox or in a web browser. There are no subscriptions, no ads and no accounts with us.</p>
 
   <div class="card">
-    <strong>The Xbox and Roku apps need an AlphaViewer server.</strong><br>
-    The apps don't include or sell any content. They connect to the AlphaViewer server you (or the person who invited you) run, usually on your home network, and play what that server holds.
+    <p><strong>The Roku and Xbox apps need an AlphaViewer server.</strong></p>
+    <p>The apps don't include or sell anything to watch. They connect to a server run by you, or by someone who has given you an account, and play what that server holds.</p>
+    <p class="muted">The server isn't available as a public download yet. For now, you need an account on a server that's already running.</p>
   </div>
 
   <h2>What it does</h2>
   <ul>
-    <li>Movies and TV shows from your own library, with artwork and details</li>
-    <li>Resume where you left off, on any device</li>
-    <li>AlphaViewer TV: channels built from your own library, with a program guide</li>
-    <li>Live TV from channel sources the server owner sets up</li>
-    <li>Plays most files directly; converts the rest on the fly</li>
+    <li><strong>Your library, looking its best.</strong> Posters, descriptions and cast for your movies and shows.</li>
+    <li><strong>Pick up where you left off.</strong> Stop on one device and carry on from another.</li>
+    <li><strong>Up Next.</strong> When an episode ends, the next one is ready to go.</li>
+    <li><strong>AlphaViewer TV.</strong> Channels made from your own library, with a program guide. Flip around, or start a program over from the beginning.</li>
+    <li><strong>Live TV.</strong> Watch channels from sources the server owner adds. None are included.</li>
+    <li><strong>New titles show up by themselves.</strong> Add a movie to the server and it appears in the apps.</li>
+    <li><strong>An account for each person.</strong> Everyone keeps their own place, and the server owner decides who can see which libraries.</li>
+    <li><strong>Plays what you have.</strong> Files play as they are when the device can handle them. The server converts the rest as you watch.</li>
   </ul>
 
-  <h2>Help</h2>
-  <p>See the <a href="support.html">Support page</a>. How the apps handle your information is explained in the <a href="privacy.html">Privacy Policy</a>.</p>
+  <h2>Private by design</h2>
+  <p>Your library, accounts and viewing history stay on the server you use. The apps have no advertising, analytics or tracking. The <a href="privacy.html">Privacy Policy</a> has the details.</p>
+
+  <h2>Need a hand?</h2>
+  <p>The <a href="support.html">Support page</a> covers setup, remote controls and common problems.</p>
 </div></main>
-<footer><div class="wrap">AlphaViewer is a free, self-hosted media server and its companion apps. It has no developer-run servers and sends nothing to its developer.</div></footer>
+<footer><div class="wrap">
+  <p>AlphaViewer is a free, self-hosted media server and its companion apps. It has no developer-run servers and sends nothing to its developer.</p>
+  <p>AlphaViewer uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by <a href="https://www.themoviedb.org/">TMDB</a>. Metadata provided by <a href="https://thetvdb.com/">TheTVDB</a>. Please consider adding missing information or subscribing.</p>
+  <p>Roku and Xbox are trademarks of their owners, who don't sponsor or endorse AlphaViewer.</p>
+</div></footer>
 </body>
 </html>

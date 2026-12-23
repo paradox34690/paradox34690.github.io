@@ -4,55 +4,41 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AlphaViewer Privacy Policy</title>
-  <style>
-    :root { --bg:#060914; --surface:#111827; --border:#1f2a3d; --text:#e8edf5; --muted:#9aa6b8; --accent:#188bff; }
-    * { box-sizing: border-box; }
-    body { margin:0; background:var(--bg); color:var(--text); font:17px/1.65 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-    header { border-bottom:1px solid var(--border); }
-    .wrap { max-width:820px; margin:0 auto; padding:0 20px; }
-    nav { display:flex; align-items:center; gap:22px; padding:18px 0; flex-wrap:wrap; }
-    nav .brand { font-weight:700; font-size:20px; color:var(--text); text-decoration:none; margin-right:auto; }
-    nav .brand span { color:var(--accent); }
-    nav a { color:var(--muted); text-decoration:none; }
-    nav a:hover, nav a.on { color:var(--text); }
-    main { padding:40px 0 60px; }
-    h1 { font-size:34px; line-height:1.2; margin:0 0 8px; }
-    h2 { font-size:22px; margin:36px 0 8px; }
-    p, li { color:var(--text); }
-    .muted { color:var(--muted); }
-    a { color:var(--accent); }
-    ul { padding-left:22px; }
-    .card { background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:18px 22px; margin:18px 0; }
-    footer { border-top:1px solid var(--border); color:var(--muted); font-size:14px; padding:22px 0 40px; }
-  </style>
+  <meta name="description" content="What the AlphaViewer apps and server do with your information.">
+  <meta property="og:title" content="AlphaViewer Privacy Policy">
+  <meta property="og:description" content="What the AlphaViewer apps and server do with your information.">
+  <meta property="og:image" content="https://paradox34690.github.io/hero.jpg">
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header><div class="wrap"><nav>
-  <a class="brand" href="index.html">Alpha<span>Viewer</span></a>
+  <a class="brand" href="index.html"><img src="icon.png" alt=""><span>Alpha<span>Viewer</span></span></a>
   <a href="index.html">Home</a>
   <a href="support.html">Support</a>
-  <a href="privacy.html" class="on">Privacy</a>
+  <a href="privacy.html" class="on" aria-current="page">Privacy</a>
+  <a href="terms.html">Terms</a>
 </nav></div></header>
 <main><div class="wrap">
-  <h1>Privacy Policy</h1>
-  <p class="muted">Effective November 21, 2026. Applies to the AlphaViewer server software and the AlphaViewer apps for Xbox, Roku and the web.</p>
+<h1>Privacy Policy</h1>
+  <p class="muted">Effective December 23, 2026. Applies to the AlphaViewer server software and the AlphaViewer apps for Roku, Xbox and the web.</p>
 
   <h2>The short version</h2>
-  <p>AlphaViewer is self-hosted. The apps talk <strong>only</strong> to the AlphaViewer server you choose, which is normally a computer on your own home network run by you or someone you know. The developer of AlphaViewer runs no servers, collects nothing, and never receives any of your information. There is no advertising, analytics or tracking of any kind.</p>
+  <p>AlphaViewer is self-hosted. The apps talk <strong>only</strong> to the AlphaViewer server you choose, which is normally a computer on your own home network run by you or someone you know. The developer of AlphaViewer runs no servers and never receives information from the apps or the server. There is no advertising, analytics or tracking of any kind.</p>
 
   <h2>What the apps store on your device</h2>
   <ul>
     <li>The address of your AlphaViewer server</li>
     <li>A sign-in token, so you don't have to type your password every time</li>
-    <li>A random device identifier created by the app</li>
+    <li>A device identifier used only by AlphaViewer. The app creates it at random, or on Roku, the Roku system provides it.</li>
     <li>Your settings, such as preferred audio and subtitle language and the last channel you watched</li>
   </ul>
-  <p>Removing the app removes this information.</p>
+  <p>Removing the app removes this information from your device.</p>
 
   <h2>What the apps send to your AlphaViewer server</h2>
   <ul>
     <li><strong>Your username and password</strong> when you sign in</li>
-    <li><strong>Device details:</strong> the device's model name (for example "Xbox Series S"), the app's name and version, and the app's random device identifier. The server uses these to list your devices and to send video in a format the device can play.</li>
+    <li><strong>Device details:</strong> the device's model name (for example "Roku Ultra"), the app's name and version, and the device identifier described above. The server uses these to list your devices and to send video in a format the device can play.</li>
     <li><strong>Viewing information:</strong> what you're watching, how far you've got, and whether it's playing or paused. The server uses this to let you resume later and to show the server owner what's being watched right now.</li>
     <li><strong>Your device's network (IP) address,</strong> which any network connection reveals to the computer it connects to</li>
   </ul>
@@ -60,7 +46,10 @@
 
   <h2>What the server does with it</h2>
   <p>The AlphaViewer server keeps user accounts, watch progress and the list of signed-in devices on the computer it runs on. Who is watching what right now is kept in memory only and is cleared when the server restarts. This information is controlled by the person who runs that server, who can see it in the server's admin pages and can delete users and devices there.</p>
-  <p>To find artwork, descriptions and subtitles for the server owner's own movies and shows, the server may look up titles with third-party information services chosen by the server owner (such as TMDB, TheTVDB and SubDL), and it may connect to live TV sources the owner adds. Those lookups are about the media, not about you, and they don't include your account or viewing information.</p>
+  <p>To find artwork, descriptions and subtitles for the server owner's own movies and shows, the server may look up titles with third-party information services such as TMDB, TheTVDB and SubDL. If the owner sets up Live TV, the server also connects to the channel sources they add and to program guide services. These requests are about the media, not about you, and they don't include your account or viewing information. As with any connection, those services can see the server's network address.</p>
+
+  <h2>How information travels</h2>
+  <p>The apps are set up to use an encrypted connection (HTTPS) for signing in and browsing. On Roku and Xbox, video and artwork travel between the server and your device without encryption. If the server owner or you choose HTTP instead of HTTPS, sign-in isn't encrypted either.</p>
 
   <h2>Children</h2>
   <p>AlphaViewer is not directed at children and does not knowingly collect information from them. Accounts are created by the server owner.</p>
@@ -68,12 +57,19 @@
   <h2>Your choices</h2>
   <p>Because your information lives on the server you connect to, the person who runs that server can view, change or delete it. If that's you, you're in control. If someone else runs the server, ask them.</p>
 
+  <h2>This website and support requests</h2>
+  <p>This website is hosted by GitHub, and support requests are handled on GitHub. GitHub may record visits, including your network address, under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">its own privacy statement</a>. Support requests are public, and we can read what you post there.</p>
+
   <h2>Changes</h2>
   <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
 
   <h2>Contact</h2>
   <p>Questions about this policy: <a href="https://github.com/paradox34690/paradox34690.github.io/issues">open a request on GitHub</a>, or see the <a href="support.html">Support page</a>.</p>
 </div></main>
-<footer><div class="wrap">AlphaViewer is a free, self-hosted media server and its companion apps. It has no developer-run servers and sends nothing to its developer.</div></footer>
+<footer><div class="wrap">
+  <p>AlphaViewer is a free, self-hosted media server and its companion apps. It has no developer-run servers and sends nothing to its developer.</p>
+  <p>AlphaViewer uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by <a href="https://www.themoviedb.org/">TMDB</a>. Metadata provided by <a href="https://thetvdb.com/">TheTVDB</a>. Please consider adding missing information or subscribing.</p>
+  <p>Roku and Xbox are trademarks of their owners, who don't sponsor or endorse AlphaViewer.</p>
+</div></footer>
 </body>
 </html>

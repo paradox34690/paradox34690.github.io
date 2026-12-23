@@ -4,59 +4,121 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AlphaViewer Support</title>
-  <style>
-    :root { --bg:#060914; --surface:#111827; --border:#1f2a3d; --text:#e8edf5; --muted:#9aa6b8; --accent:#188bff; }
-    * { box-sizing: border-box; }
-    body { margin:0; background:var(--bg); color:var(--text); font:17px/1.65 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-    header { border-bottom:1px solid var(--border); }
-    .wrap { max-width:820px; margin:0 auto; padding:0 20px; }
-    nav { display:flex; align-items:center; gap:22px; padding:18px 0; flex-wrap:wrap; }
-    nav .brand { font-weight:700; font-size:20px; color:var(--text); text-decoration:none; margin-right:auto; }
-    nav .brand span { color:var(--accent); }
-    nav a { color:var(--muted); text-decoration:none; }
-    nav a:hover, nav a.on { color:var(--text); }
-    main { padding:40px 0 60px; }
-    h1 { font-size:34px; line-height:1.2; margin:0 0 8px; }
-    h2 { font-size:22px; margin:36px 0 8px; }
-    p, li { color:var(--text); }
-    .muted { color:var(--muted); }
-    a { color:var(--accent); }
-    ul { padding-left:22px; }
-    .card { background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:18px 22px; margin:18px 0; }
-    footer { border-top:1px solid var(--border); color:var(--muted); font-size:14px; padding:22px 0 40px; }
-  </style>
+  <meta name="description" content="Setup, remote controls and fixes for the AlphaViewer apps on Roku, Xbox and the web.">
+  <meta property="og:title" content="AlphaViewer Support">
+  <meta property="og:description" content="Setup, remote controls and fixes for the AlphaViewer apps on Roku, Xbox and the web.">
+  <meta property="og:image" content="https://paradox34690.github.io/hero.jpg">
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header><div class="wrap"><nav>
-  <a class="brand" href="index.html">Alpha<span>Viewer</span></a>
+  <a class="brand" href="index.html"><img src="icon.png" alt=""><span>Alpha<span>Viewer</span></span></a>
   <a href="index.html">Home</a>
-  <a href="support.html" class="on">Support</a>
+  <a href="support.html" class="on" aria-current="page">Support</a>
   <a href="privacy.html">Privacy</a>
+  <a href="terms.html">Terms</a>
 </nav></div></header>
 <main><div class="wrap">
-  <h1>Support</h1>
-  <p class="muted">Help for the AlphaViewer server and the AlphaViewer apps for Xbox, Roku and the web.</p>
+<h1>Support</h1>
+  <p class="muted">Help with the AlphaViewer apps for Roku, Xbox and web browsers.</p>
 
-  <div class="card">
-    <strong>Get help or report a problem:</strong> <a href="https://github.com/paradox34690/paradox34690.github.io/issues">open a support request on GitHub</a><br>
-    <span class="muted">You'll need a free GitHub account. Please say which app you're using (Xbox, Roku or web), its version (shown in the app's Settings) and what happened. Don't post passwords or your server's address.</span>
-  </div>
-
-  <h2>Getting started on Xbox</h2>
-  <ol>
-    <li>Make sure an AlphaViewer server is running. It's usually a computer on your home network.</li>
-    <li>Open AlphaViewer on the Xbox. On <strong>Connect to your server</strong>, use the D-pad to choose <strong>Address</strong>, press <strong>A</strong>, and type the server's address (for example <code>192.168.1.20</code>).</li>
-    <li>Leave Protocol and Port as they are unless the server owner told you otherwise, then choose <strong>Connect</strong>.</li>
-    <li>Sign in with the username and password from the server owner.</li>
-  </ol>
-
-  <h2>Common problems</h2>
   <ul>
-    <li><strong>"Could not reach server":</strong> check the address, that the server computer is on, and that the Xbox is on the same network (or that the server owner has set up access from outside it).</li>
-    <li><strong>Sign-in fails:</strong> the username and password are set by whoever runs the server. Ask them to check your account.</li>
-    <li><strong>A video won't play or keeps buffering:</strong> try a lower quality in the player, or ask the server owner to check the server's activity screen.</li>
+    <li><a href="#setup">Set up the Roku or Xbox app</a></li>
+    <li><a href="#browser">Watch in a web browser</a></li>
+    <li><a href="#controls">Remote and controller buttons</a></li>
+    <li><a href="#problems">Fix a problem</a></li>
+    <li><a href="#owners">If you run the server</a></li>
+    <li><a href="#contact">Contact support</a></li>
   </ul>
+
+  <h2 id="setup">Set up the Roku or Xbox app</h2>
+  <p>You need three things from whoever runs your AlphaViewer server: its <strong>address</strong>, your <strong>username</strong> and your <strong>password</strong>. The steps are the same on both devices. Press <strong>OK</strong> on a Roku remote or <strong>A</strong> on an Xbox controller to select.</p>
+  <ol>
+    <li>Make sure the server is running. It's usually a computer on your home network.</li>
+    <li>Open AlphaViewer. On <strong>Connect to your server</strong>, select <strong>Address</strong> and type the server's address, for example <code>192.168.1.20</code>.</li>
+    <li>Leave <strong>Protocol</strong> on HTTPS and <strong>Port</strong> on 5443, unless whoever runs the server told you something different.</li>
+    <li>Select <strong>Connect</strong>, then sign in with your username and password.</li>
+  </ol>
+  <p>You stay signed in after that, as long as you use the app at least once every 90 days.</p>
+
+  <h3>If the server's address changes</h3>
+  <p>Select <strong>Change Server</strong> on the sign-in screen or in Settings, and enter the new address. If it's the same server, you won't have to sign in again.</p>
+
+  <h2 id="browser">Watch in a web browser</h2>
+  <p>Go to <code>https://</code> followed by the server's address and <code>:5443</code>, for example <code>https://192.168.1.20:5443</code>.</p>
+  <p>Your browser may warn that the connection isn't private. That happens because the server makes its own security certificate. Only continue if you typed the address yourself and you know who runs that server.</p>
+
+  <h2 id="controls">Remote and controller buttons</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>To do this</th><th>Roku remote</th><th>Xbox controller</th></tr></thead>
+    <tbody>
+      <tr><td>Select</td><td>OK</td><td>A</td></tr>
+      <tr><td>Go back</td><td>Back</td><td>B</td></tr>
+      <tr><td>Open Settings</td><td>* (Star)</td><td>Y or Menu</td></tr>
+      <tr><td>Play or pause</td><td>Play/Pause</td><td>X</td></tr>
+      <tr><td>Move through a movie</td><td>Left / Right, or Rewind / Fast Forward, then OK</td><td>Left / Right, or LT / RT, then A</td></tr>
+      <tr><td>Show the player controls</td><td>Down or OK</td><td>Down or A</td></tr>
+      <tr><td>Open the guide while watching a channel</td><td>Up</td><td>Up</td></tr>
+      <tr><td>Jump to a letter in the library</td><td>Right, past the last poster</td><td>Right, past the last poster</td></tr>
+    </tbody>
+  </table></div>
+  <p>Hold a direction to keep moving.</p>
+
+  <h2 id="problems">Fix a problem</h2>
+
+  <h3>The app can't reach the server</h3>
+  <ul>
+    <li>Check that the server computer is on, awake and running AlphaViewer.</li>
+    <li>Check the address. Home networks sometimes give a computer a new one. If it changed, use <strong>Change Server</strong>.</li>
+    <li>Check that your Roku or Xbox is on the same network as the server. Away from home, it only works if the server owner has set that up.</li>
+  </ul>
+
+  <h3>Sign-in doesn't work</h3>
+  <ul>
+    <li>Your username and password are set by whoever runs the server. We can't look them up or reset them.</li>
+    <li>After five wrong tries, the server blocks sign-ins from your network for up to 15 minutes. Wait, then try again.</li>
+  </ul>
+
+  <h3>I can sign in, but posters are missing or nothing plays</h3>
+  <p>The Roku and Xbox apps load video and artwork through a second port, <strong>5261</strong>. Ask the server owner to check that the server computer's firewall allows both 5443 and 5261 on the home network.</p>
+
+  <h3>A video buffers or stops</h3>
+  <ul>
+    <li>Use a network cable for the server if you can. Wi-Fi is the usual bottleneck.</li>
+    <li>Try another title. If only one has trouble, its file may be damaged.</li>
+    <li>If several people are watching, the server may be busy. The owner can see what's playing under Admin, in Activity.</li>
+  </ul>
+
+  <h3>A movie or show is missing</h3>
+  <p>New titles normally appear within a minute of the server adding them. If one doesn't, your account may not have access to that library. Ask the server owner.</p>
+
+  <h3>A Live TV channel won't play</h3>
+  <p>Live TV channels come from sources the server owner adds. AlphaViewer doesn't run them, and they can go off the air at any time. Try another channel, then tell the server owner.</p>
+
+  <h2 id="owners">If you run the server</h2>
+  <ul>
+    <li><strong>Moving your files to another drive?</strong> Go to Admin, then Libraries, then Edit, and use <strong>Moved...</strong>. Don't delete the library and scan it again.</li>
+    <li><strong>Forgotten passwords:</strong> set a new one for the person under Admin, in Users.</li>
+    <li><strong>Moving the server to a new address?</strong> Tell everyone the new one so they can use Change Server.</li>
+  </ul>
+
+  <h2 id="contact">Contact support</h2>
+  <div class="card">
+    <p><a href="https://github.com/paradox34690/paradox34690.github.io/issues"><strong>Open a support request on GitHub</strong></a></p>
+    <p>You'll need a free GitHub account. Tell us:</p>
+    <ul>
+      <li>which device you're using, such as a Roku Ultra, an Xbox Series S or Chrome on Windows</li>
+      <li>what you were doing, and what happened</li>
+      <li>the exact wording of any error message</li>
+    </ul>
+    <p><strong>Requests are public.</strong> Don't post passwords, your server's address or anything else private.</p>
+  </div>
 </div></main>
-<footer><div class="wrap">AlphaViewer is a free, self-hosted media server and its companion apps. It has no developer-run servers and sends nothing to its developer.</div></footer>
+<footer><div class="wrap">
+  <p>AlphaViewer is a free, self-hosted media server and its companion apps. It has no developer-run servers and sends nothing to its developer.</p>
+  <p>AlphaViewer uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by <a href="https://www.themoviedb.org/">TMDB</a>. Metadata provided by <a href="https://thetvdb.com/">TheTVDB</a>. Please consider adding missing information or subscribing.</p>
+  <p>Roku and Xbox are trademarks of their owners, who don't sponsor or endorse AlphaViewer.</p>
+</div></footer>
 </body>
 </html>
